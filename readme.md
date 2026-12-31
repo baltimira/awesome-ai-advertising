@@ -62,6 +62,7 @@ AI-assisted campaign management, budget optimization, and creative testing.
 
 - [AdRiseLab AI Media Buyer](https://adriselab.com/product/ai-media-buyer) - AI performance marketer that analyzes accounts and manages Meta campaigns.
 - [Madgicx](https://madgicx.com) - AI optimization and automation layer for Meta Ads accounts.
+- [Madison](https://github.com/zernio-dev/madison) - Open-source, self-hosted agent that monitors Google Ads and Meta Ads accounts and stages changes for approval through a Zernio account.
 - [Marpipe](https://www.marpipe.com) - Multivariate creative testing at scale with catalog ad design.
 - [Motion](https://motionapp.com) - Creative analytics that connects ad performance to specific creative elements.
 - [Northbeam](https://www.northbeam.io) - Multi-touch attribution and media mix modeling for paid acquisition.
